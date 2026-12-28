@@ -366,3 +366,8 @@ During and after a subiquity autoinstall run, the following log files are the fa
 
 * [Ubuntu Autoinstall Reference](https://canonical-subiquity.readthedocs-hosted.com/en/latest/reference/autoinstall-reference.html)
 * [Ubuntu Autoinstall Quick Start](https://canonical-subiquity.readthedocs-hosted.com/en/latest/howto/autoinstall-quickstart.html)
+
+
+## Trademarks
+
+CIS Benchmarks is a trademark of the Center for Internet Security. This project is not affiliated with or endorsed by CIS.
